@@ -1,8 +1,9 @@
 {
 	"categories": [
-		"Downloader"
+		"Downloaders",
+		"Video"
 	],
-	"description": "Reaparr (formerly PlexRipper) is a self-hosted Plex media downloader for movies, TV shows, music, and photos, with Sonarr and Radarr integration.",
+	"description": "Reaparr (formerly PlexRipper) is a self-hosted Plex media downloader for movies, TV shows, music, and photos. Browse and filter libraries across multiple Plex accounts and servers, choose download destinations, and use parallel, resumable downloads. Integrates with Sonarr and Radarr as an indexer and download client.",
 	"env": [
 		{
 			"default": "1000",
@@ -13,11 +14,18 @@
 			"default": "1000",
 			"label": "PGID",
 			"name": "PGID"
+		},
+		{
+			"default": "Etc/UTC",
+			"label": "Timezone",
+			"name": "TZ"
 		}
 	],
+	"image_arm64": "reaparr/reaparr:latest",
 	"image_amd64": "reaparr/reaparr:latest",
 	"logo": "https://raw.githubusercontent.com/Reaparr/Reaparr/refs/heads/dev/export/reaparr/logo/reaparr-full.svg",
 	"name": "Reaparr",
+	"note": "Requires a Plex account with access to at least one Plex server. Set PUID and PGID to the user and group that own your storage, and ensure all mounted folders are writable. The existing PlexRipper host configuration directory is retained; it is mounted at /Config in Reaparr. Back up existing configuration before upgrading. Open the web interface on port 7000 to complete setup.",
 	"officialDoc": "https://www.reaparr.rocks/docs/installation/docker",
 	"platform": "linux",
 	"ports": [
