@@ -1,0 +1,25 @@
+{
+	"categories": [
+		"Other",
+		"Tools"
+	],
+	"description": "Full node for Nano (XNO), a feeless cryptocurrency with sub-second confirmation. Joins the live network on peering port 7075; the RPC (7076) stays inside the container unless you publish it yourself.",
+	"image_amd64": "nanocurrency/nano:V28.2",
+	"logo": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nano.svg",
+	"name": "nano-node",
+	"officialDoc": "https://docs.nano.org/running-a-node/node-setup/",
+	"platform": "linux",
+	"ports": [
+		"7075:7075/tcp"
+	],
+	"restart_policy": "unless-stopped",
+	"title": "Nano Node",
+	"type": 1,
+	"volumes": [
+		{
+			"bind": "/portainer/Files/AppData/Config/NanoNode",
+			"container": "/root"
+		}
+	],
+	"webpage": "https://nano.org"
+}
