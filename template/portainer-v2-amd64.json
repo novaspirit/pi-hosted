@@ -5533,6 +5533,30 @@
 				"Other",
 				"Tools"
 			],
+			"description": "Full node for Nano (XNO), a feeless cryptocurrency with sub-second confirmation. Joins the live network on peering port 7075; the RPC (7076) stays inside the container unless you publish it yourself.",
+			"image": "nanocurrency/nano:V28.2",
+			"logo": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nano.svg",
+			"name": "nano-node",
+			"platform": "linux",
+			"ports": [
+				"7075:7075/tcp"
+			],
+			"restart_policy": "unless-stopped",
+			"title": "Nano Node",
+			"type": 1,
+			"volumes": [
+				{
+					"bind": "/portainer/Files/AppData/Config/NanoNode",
+					"container": "/root"
+				}
+			],
+			"note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nano.org\" target=\"_blank\">https://nano.org</a><br><b>Official Docker Documentation: </b><a href=\"https://docs.nano.org/running-a-node/node-setup/\" target=\"_blank\">https://docs.nano.org/running-a-node/node-setup/</a><br><br><br>"
+		},
+		{
+			"categories": [
+				"Other",
+				"Tools"
+			],
 			"description": "Troubleshoot slowdowns and anomalies in your infrastructure with thousands of per-second metrics, meaningful visualizations, and insightful health alarms with zero configuration.",
 			"env": [
 				{
